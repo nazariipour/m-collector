@@ -1,8 +1,8 @@
 {
   "upstream": "mahsanet/MahsaFreeConfig",
-  "revision": "0c4627b8ec16a83424bc085ff7302eeec334d0f7",
-  "uniqueCount": 8,
-  "inputCount": 8,
+  "revision": "31af4c6f6083219ddee7887f8715238c6f38b6dc",
+  "uniqueCount": 10,
+  "inputCount": 10,
   "duplicatesRemoved": 0,
   "deduplication": "exact URI lines; parameters and labels preserved",
   "connectionTested": false,
@@ -11,7 +11,7 @@
       "path": "app/sub.txt",
       "status": "unsupported",
       "count": 0,
-      "sha256": "b85258ec92e6dc4ec3f4e8cace62107a205bdb879cfe68e294346275349ff50b",
+      "sha256": "1797dcd942148aa972b8d022c8a55afcede60bf2432fdf003825621d5474b5de",
       "reason": "Base64 content is not UTF-8 text"
     },
     {
@@ -23,9 +23,9 @@
     },
     {
       "path": "mci/sub_1.txt",
-      "status": "empty",
-      "count": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "status": "included",
+      "count": 1,
+      "sha256": "6c344ff1fc939b940fe4b51b6ccf6e0e979ac507cc1f8cbee97177bcb99f1482"
     },
     {
       "path": "mci/sub_2.txt",
@@ -48,8 +48,8 @@
     {
       "path": "mtn/sub_1.txt",
       "status": "included",
-      "count": 8,
-      "sha256": "790efb632cf7e169fc4f3838dbed15d59da96f131e399443aebc5a6c164c436c"
+      "count": 9,
+      "sha256": "27900772b7adb00558d5fc14d801697ad1aa92928d3b0cc73405a5230c05672a"
     },
     {
       "path": "mtn/sub_2.txt",
