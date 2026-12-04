@@ -1,9 +1,9 @@
 {
   "upstream": "mahsanet/MahsaFreeConfig",
-  "revision": "b1d65148ea67c6e9dfbe6a8b5c99c887d6d96b75",
-  "uniqueCount": 10,
-  "inputCount": 10,
-  "duplicatesRemoved": 0,
+  "revision": "038d0bdec85fefcbfbf721bc8f5521da08e9f3f4",
+  "uniqueCount": 165,
+  "inputCount": 240,
+  "duplicatesRemoved": 75,
   "deduplication": "exact URI lines; parameters and labels preserved",
   "connectionTested": false,
   "files": [
@@ -11,63 +11,63 @@
       "path": "app/sub.txt",
       "status": "unsupported",
       "count": 0,
-      "sha256": "6e441c65add4c66b50990c47c092a9eb5cad50100357b5eca61d6f14a84bc1e6",
+      "sha256": "4559ea1bd475c119e7c98bf06be6eef6852064fab91fde95891b04f1b61f110c",
       "reason": "Base64 content is not UTF-8 text"
     },
     {
       "path": "app/wireguard.txt",
       "status": "unsupported",
       "count": 0,
-      "sha256": "a21bc1a0538d24861bbe2fe25118688f97994dfa718c8c774692388d6541471e",
+      "sha256": "6afff572be7452f35025ca73e6317fd0f96581db542280a5a741b3167f8748f9",
       "reason": "Base64 content is not UTF-8 text"
     },
     {
       "path": "mci/sub_1.txt",
       "status": "included",
-      "count": 1,
-      "sha256": "6c344ff1fc939b940fe4b51b6ccf6e0e979ac507cc1f8cbee97177bcb99f1482"
+      "count": 30,
+      "sha256": "f5493d2d057141eb6b256c713b06a66343f66c948046e58e3a9476c8b003529a"
     },
     {
       "path": "mci/sub_2.txt",
-      "status": "empty",
-      "count": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "status": "included",
+      "count": 30,
+      "sha256": "2a8c12440d3bbefb92ec322a8e5efc81ab856b48aa1bcf74ce2188ec273995de"
     },
     {
       "path": "mci/sub_3.txt",
-      "status": "empty",
-      "count": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "status": "included",
+      "count": 30,
+      "sha256": "104a8cdeb0bd7cce5be26ffee7b5f124a421a85543515f6c3d06ef584246fe5a"
     },
     {
       "path": "mci/sub_4.txt",
-      "status": "empty",
-      "count": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "status": "included",
+      "count": 30,
+      "sha256": "804e31ce474c15e5ed2ec43694ae7c7e8dbd24bf02d6e38c7de3bf60e4cbe76d"
     },
     {
       "path": "mtn/sub_1.txt",
       "status": "included",
-      "count": 9,
-      "sha256": "3c84f5f2cf359aaabca7078815e1612a4d5b3b2ee8861f9d21b80adf0162fa18"
+      "count": 30,
+      "sha256": "373a298cba36753040383eb178706012b4a11a86fabf208726f67bf39464dc10"
     },
     {
       "path": "mtn/sub_2.txt",
-      "status": "empty",
-      "count": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "status": "included",
+      "count": 30,
+      "sha256": "087c878a5f49abd95e90dcdbd536b57037c691c66f46a7707539d2814ba3d008"
     },
     {
       "path": "mtn/sub_3.txt",
-      "status": "empty",
-      "count": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "status": "included",
+      "count": 30,
+      "sha256": "1253280c405412534a355dd24458e70eef6fe801b6c480151290eda6cfd54727"
     },
     {
       "path": "mtn/sub_4.txt",
-      "status": "empty",
-      "count": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "status": "included",
+      "count": 30,
+      "sha256": "cc61323ab9028d81181a11f55c9d67bba7f7af2484d70b094d96f69222e8bbde"
     }
   ]
 }
